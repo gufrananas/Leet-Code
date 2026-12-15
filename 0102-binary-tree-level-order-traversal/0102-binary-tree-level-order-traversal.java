@@ -15,7 +15,7 @@
  */
 class Solution {
     public List<List<Integer>> levelOrder(TreeNode root) {
-        List<List<Integer>>result=new ArrayList<>();
+        List<List<Integer>> result=new ArrayList<>();
         if(root==null){
             return result;
         }
@@ -36,6 +36,6 @@ class Solution {
             }
             result.add(currentLevel);
         }
-        return result;
+    return result;
     }
 }
